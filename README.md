@@ -1,1 +1,1 @@
-# multi-agent
+# multi-AI-agent
